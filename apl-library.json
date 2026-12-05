@@ -1,0 +1,20 @@
+{
+  "name": "qiskit_mitigation",
+  "package": "qiskit-mitigation",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit_mitigation — مكتبة qiskit_mitigation للغة APL للغة APL",
+  "description": "مكتبة qiskit_mitigation للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_mitigation.",
+  "entry": "qiskit_mitigation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit-mitigation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit_mitigation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_mitigation"
+}
